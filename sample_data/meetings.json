@@ -1,0 +1,7 @@
+[
+  {"date": "2026-01-12", "time": "10:00", "title": "Monthly Operations Sync", "location": "Conference Room A", "attendees": ["Alex Rivera", "Priya Shah", "Jordan Lee", "Sam Okafor"]},
+  {"date": "2026-01-14", "time": "14:00", "title": "Website Review", "location": "Video call", "attendees": ["Jordan Lee", "Sam Okafor", "Alex Rivera"]},
+  {"date": "2026-01-20", "time": "11:00", "title": "Vendor Check-in", "location": "Conference Room B", "attendees": ["Priya Shah", "Alex Rivera"]},
+  {"date": "2026-02-09", "time": "10:00", "title": "Monthly Operations Sync", "location": "Conference Room A", "attendees": ["Alex Rivera", "Priya Shah", "Jordan Lee", "Sam Okafor"]},
+  {"date": "2026-03-04", "time": "09:00", "title": "Staff Training Day", "location": "Main Hall", "attendees": ["Alex Rivera", "Priya Shah", "Jordan Lee", "Sam Okafor"]}
+]

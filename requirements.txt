@@ -1,0 +1,3 @@
+# The agent itself uses only Python's standard library, so nothing is needed to run it.
+# This is only for running the tests:
+pytest

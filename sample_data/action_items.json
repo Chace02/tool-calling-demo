@@ -1,0 +1,9 @@
+[
+  {"id": 1, "owner": "Priya Shah",   "task": "Get two competing quotes for the copier lease renewal", "due": "2026-01-23", "status": "open"},
+  {"id": 2, "owner": "Sam Okafor",   "task": "Review the homepage draft and send comments", "due": "2026-01-16", "status": "open"},
+  {"id": 3, "owner": "Alex Rivera",  "task": "Review the homepage draft", "due": "2026-01-18", "status": "open"},
+  {"id": 4, "owner": "Jordan Lee",   "task": "Publish the new homepage", "due": "2026-01-19", "status": "open"},
+  {"id": 5, "owner": "Sam Okafor",   "task": "Prepare a breakdown of toner spending for the last three months", "due": "2026-02-06", "status": "open"},
+  {"id": 6, "owner": "Jordan Lee",   "task": "Book the conference room and send a calendar invite for the training day", "due": "2026-01-16", "status": "open"},
+  {"id": 7, "owner": "Alex Rivera",  "task": "Draft the training agenda and share it", "due": "2026-02-20", "status": "open"}
+]
